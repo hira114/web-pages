@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Journal — LAND Interiors</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&amp;display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed": "#181c20",
+            "surface-container-highest": "#e6e2d7",
+            "on-secondary-container": "#795e3a",
+            "on-secondary-fixed-variant": "#5a4221",
+            "on-surface-variant": "#43474f",
+            "on-error-container": "#93000a",
+            "inverse-surface": "#323129",
+            "surface-container-low": "#f7f3e8",
+            "surface-container-high": "#ece8dd",
+            "tertiary": "#262a2e",
+            "on-primary-container": "#8eace4",
+            "tertiary-fixed": "#e0e3e8",
+            "surface": "#fdf9ee",
+            "tertiary-fixed-dim": "#c3c7cc",
+            "surface-dim": "#dedacf",
+            "surface-bright": "#fdf9ee",
+            "background": "#fdf9ee",
+            "error": "#ba1a1a",
+            "surface-container-lowest": "#ffffff",
+            "inverse-primary": "#abc7ff",
+            "secondary": "#745a36",
+            "on-background": "#1c1c15",
+            "surface-tint": "#405e92",
+            "secondary-fixed": "#ffddb5",
+            "secondary-container": "#ffdaad",
+            "primary-fixed": "#d7e3ff",
+            "on-surface": "#1c1c15",
+            "on-tertiary-fixed-variant": "#43474c",
+            "surface-variant": "#e6e2d7",
+            "on-error": "#ffffff",
+            "on-secondary-fixed": "#2a1800",
+            "primary": "#002858",
+            "outline": "#747780",
+            "on-tertiary-container": "#a8abb1",
+            "on-primary-fixed-variant": "#274679",
+            "inverse-on-surface": "#f5f0e5",
+            "on-tertiary": "#ffffff",
+            "on-primary-fixed": "#001b3f",
+            "primary-fixed-dim": "#abc7ff",
+            "on-secondary": "#ffffff",
+            "outline-variant": "#c4c6d0",
+            "tertiary-container": "#3c4044",
+            "on-primary": "#ffffff",
+            "primary-container": "#1e3f71",
+            "error-container": "#ffdad6",
+            "surface-container": "#f2eee3",
+            "secondary-fixed-dim": "#e4c196"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "fontFamily": {
+            "headline": ["Plus Jakarta Sans"],
+            "body": ["Plus Jakarta Sans"],
+            "label": ["Plus Jakarta Sans"],
+            "editorial": ["Lora"]
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .editorial-text {
+      font-family: 'Lora', serif;
+    }
+
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+
+<body class="bg-surface font-body text-on-surface">
+  <!-- TopAppBar -->
+  <header class="fixed top-0 w-full z-50 glass-nav">
+    <div class="flex justify-between items-center w-full px-8 py-6 max-w-screen-2xl mx-auto">
+      <div class="text-2xl font-bold tracking-tighter text-[#002858] dark:text-slate-50 font-headline">
+        LAND Interiors
+      </div>
+      <nav class="hidden md:flex gap-12 items-center">
+        <a href="index.html"
+          class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">Portfolio</a>
+        <a href="services.html"
+          class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">
+          Services </a>
+        <a href="journal.html"
+          class="text-[#002858] dark:text-white border-b border-[#002858] pb-1 font-plus-jakarta tracking-tight">Journal</a>
+        <a href="about.html"
+          class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">About</a>
+        <a href="contact.html"
+          class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">Contact</a>
+      </nav>
+      <button
+        class="bg-primary text-on-primary px-6 py-2 text-xs font-bold tracking-widest uppercase transition-all active:opacity-70">
+        Inquire
+      </button>
+    </div>
+  </header>
+  <main class="pt-32 pb-24 px-6 md:px-12 max-w-[1920px] mx-auto">
+    <!-- Hero Header -->
+    <section class="mb-20">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+        <div class="max-w-2xl">
+          <h1 class="text-[clamp(3rem,8vw,5.5rem)] font-extrabold tracking-tighter leading-[0.9] text-primary mb-6">THE
+            JOURNAL</h1>
+          <p class="text-xl md:text-2xl font-editorial italic text-secondary leading-relaxed">
+            A curated exploration of architectural precision, the philosophy of space, and the materials that define the
+            modern soul.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Filter Bar -->
+    <section class="mb-16 overflow-x-auto hide-scrollbar">
+      <div class="flex items-center space-x-12 border-b border-outline-variant/20 pb-4 min-w-max">
+        <button
+          class="text-primary font-bold tracking-widest text-xs uppercase border-b-2 border-primary pb-4 -mb-[18px]">All
+          Entries</button>
+        <button
+          class="text-on-surface-variant font-medium tracking-widest text-xs uppercase hover:text-primary transition-colors pb-4 -mb-[18px]">Architecture</button>
+        <button
+          class="text-on-surface-variant font-medium tracking-widest text-xs uppercase hover:text-primary transition-colors pb-4 -mb-[18px]">Materials</button>
+        <button
+          class="text-on-surface-variant font-medium tracking-widest text-xs uppercase hover:text-primary transition-colors pb-4 -mb-[18px]">Inspiration</button>
+        <button
+          class="text-on-surface-variant font-medium tracking-widest text-xs uppercase hover:text-primary transition-colors pb-4 -mb-[18px]">Process</button>
+        <button
+          class="text-on-surface-variant font-medium tracking-widest text-xs uppercase hover:text-primary transition-colors pb-4 -mb-[18px]">Interiors</button>
+      </div>
+    </section>
+    <!-- Featured Article: Architectural Overlay pattern -->
+    <section class="mb-32">
+      <div class="relative grid grid-cols-12 gap-0">
+        <div class="col-span-12 md:col-span-10 relative overflow-hidden group">
+          <img alt="Future of Living"
+            class="w-full aspect-[21/9] object-cover transition-transform duration-700 group-hover:scale-105"
+            data-alt="Modern minimalist architectural structure with sharp geometric angles and glass walls reflecting a serene sunset landscape"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCswznP0hVTCWnlMIVA_wJ-Cst8Fi2Eq6DozLR48Ju5XtGd5FhIOLphBTPZzEE0nh6g1-TvZaubxn6IXbNSV0bldbeA-1hABLvlSyUh4CFVEEAcwUgGWzWOD0sTeJxE2Wi5bgzFUX3UWNKqAz2oOs9R7RaTvypxlLNH_13rtWHcQywHIngl4Qgz2iJRVM_9kQGHTfCBLlh1tEm8sVqu3g1-tfcHi8xeGHPT5M04XwEADVB_g11Uka8eyCvnCFTA_JhdxIqf4U9g8cx0" />
+          <div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors duration-500"></div>
+        </div>
+        <div
+          class="col-span-11 md:col-span-5 md:absolute md:bottom-[-40px] md:right-0 bg-surface backdrop-blur-2xl p-10 md:p-16 border-l border-t border-outline-variant/15 shadow-2xl z-10">
+          <span class="text-xs font-bold tracking-[0.2em] text-secondary uppercase block mb-4">Featured Entry / Oct
+            2024</span>
+          <h2 class="text-3xl md:text-5xl font-bold tracking-tight text-primary leading-[1.1] mb-6">
+            The Future of Living: <br />Minimalist Structures
+          </h2>
+          <p class="text-on-surface-variant leading-relaxed mb-8 max-w-md">
+            Exploring how reductive geometry and structural honesty create environments that foster psychological
+            tranquility in a chaotic world.
+          </p>
+          <a class="inline-flex items-center text-primary font-bold tracking-widest text-xs uppercase group" href="#">
+            Read Investigation
+            <span class="material-symbols-outlined ml-2 transition-transform group-hover:translate-x-2"
+              data-icon="arrow_forward">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- Editorial Grid -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-24">
+      <!-- Article 1 -->
+      <article class="flex flex-col group cursor-pointer">
+        <div class="overflow-hidden mb-8 aspect-[4/5]">
+          <img alt="Sourcing Italian Marble"
+            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+            data-alt="Close-up texture of white Italian Calacatta marble with delicate grey veining in a high-end luxury bathroom setting"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuClaieF_aMsMwCvAIoKFmtQBn3x6adPuVv-E_VrnoPH0utW0OfeXHRMqL7YxvGPqqipsExZM1yh1-ZTfsHAPFdUiY5zrRM5gfZLE0W60KX-yaAaLxNKutiy-MLeIJLovUgtRQypzKe4TKSkKEMvwno4SE_qqqBP5UmT1w8Ovp0_3ypGnk0_GBkSIxwUT8KkjSAsSLxnmYh_YPcu5mAyKSsZj55y4l0aGrcri17aQnxuUjf8TZr-wGHzwIBnggL6Rfk5fj9AV8g3TARM" />
+        </div>
+        <div class="px-2">
+          <div class="flex justify-between items-baseline mb-4">
+            <span class="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase">Materials</span>
+            <span class="text-[10px] text-on-surface-variant font-medium">12.09.24</span>
+          </div>
+          <h3 class="text-2xl font-bold text-primary mb-4 leading-tight group-hover:text-secondary transition-colors">
+            Sourcing Italian Marble: The Carrara Heritage</h3>
+          <p class="text-on-surface-variant text-sm leading-relaxed line-clamp-3">
+            A journey to the heart of Tuscany to understand the geological and cultural significance of the world's most
+            sought-after stone.
+          </p>
+        </div>
+      </article>
+      <!-- Article 2 -->
+      <article class="flex flex-col group cursor-pointer md:mt-20">
+        <div class="overflow-hidden mb-8 aspect-[4/5]">
+          <img alt="Geometry of Light"
+            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+            data-alt="Sophisticated office interior with dramatic shadow patterns created by slatted wooden window treatments and morning sunlight"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsbG5xygFsXkWaLwXM3SSddW1VC2UiNNOS8970FTukTFvxYL3qpwmd0utdlz8ziCxzj8l05NbYA5Tq01-SbEDz7_-M95qNMgkWkVK04yvFsPqXQpVW-N6HrxNLRnbVCGLDkFqoqknZsiY1TZFsDMqtW4IPr3I0nf6RMlybmXtmcoXwZqWZVJcMWetM_ghIp8r9C75oMTwnw6_ZR5cgsZwd9AWgc-LQaS3LUFi9pWj_SxfA65GFyOWa-mGnmpyM9SUP2GUZASUG9zEY" />
+        </div>
+        <div class="px-2">
+          <div class="flex justify-between items-baseline mb-4">
+            <span class="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase">Architecture</span>
+            <span class="text-[10px] text-on-surface-variant font-medium">05.09.24</span>
+          </div>
+          <h3 class="text-2xl font-bold text-primary mb-4 leading-tight group-hover:text-secondary transition-colors">
+            The Geometry of Light and Shadow</h3>
+          <p class="text-on-surface-variant text-sm leading-relaxed line-clamp-3">
+            How intentional orientation and aperture placement transform static spaces into dynamic chronometers of
+            natural passage.
+          </p>
+        </div>
+      </article>
+      <!-- Article 3 -->
+      <article class="flex flex-col group cursor-pointer">
+        <div class="overflow-hidden mb-8 aspect-[4/5]">
+          <img alt="Sustainable Luxury"
+            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+            data-alt="Eco-friendly luxury interior featuring sustainable materials like reclaimed wood, linen fabrics, and large indoor plants in a sunlit atrium"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTmXr4DJGqsPo6owhgd3HlXVYZzLJf2kL_GL2XgviOG1sIMndytB43ISa6FYL0dJ06Q6RyLvNRp9ENnJnRSwrF5EEO1-tNoxQSnewitHG7Ghk4iuuuw5Sl0zR7qmTFyir6kDTEU1FSUJwr5shMB-ENTzmKh36nNpOdJzajgkZWBCuzIbYFGTU3TTrPtzlHa43vLk2qAj4hPyP0zjjNhzsKNDVXmzlCDPeCSBraodQi7s_nBlPN0XR5QcPU9MZQww0Z-C0xowOy0Yml" />
+        </div>
+        <div class="px-2">
+          <div class="flex justify-between items-baseline mb-4">
+            <span class="text-[10px] font-bold tracking-[0.3em] text-secondary uppercase">Interiors</span>
+            <span class="text-[10px] text-on-surface-variant font-medium">28.08.24</span>
+          </div>
+          <h3 class="text-2xl font-bold text-primary mb-4 leading-tight group-hover:text-secondary transition-colors">
+            Sustainable Luxury: Beyond the Aesthetic</h3>
+          <p class="text-on-surface-variant text-sm leading-relaxed line-clamp-3">
+            Redefining opulence through the lens of ethical sourcing, longevity, and the integration of biophilic design
+            principles.
+          </p>
+        </div>
+      </article>
+    </section>
+    <!-- Newsletter Section -->
+    <section
+      class="mt-40 mb-12 bg-surface-container-low p-12 md:p-24 flex flex-col md:flex-row items-center justify-between gap-12">
+      <div class="max-w-xl text-center md:text-left">
+        <h2 class="text-4xl font-bold text-primary mb-6 tracking-tight">Stay Informed</h2>
+        <p class="text-on-surface-variant leading-relaxed editorial-text italic text-lg">
+          Subscribe to our monthly dossier for exclusive insights into global architectural trends and the evolution of
+          interior philosophy.
+        </p>
+      </div>
+      <div class="w-full max-w-md">
+        <form class="flex flex-col gap-4">
+          <div class="relative">
+            <input
+              class="w-full bg-transparent border-none border-b border-outline-variant/40 py-4 focus:ring-0 focus:border-primary text-xs tracking-widest placeholder:text-on-surface-variant/50"
+              placeholder="EMAIL ADDRESS" type="email" />
+          </div>
+          <button
+            class="bg-primary text-on-primary py-5 px-10 text-[10px] font-bold tracking-[0.2em] uppercase transition-all hover:bg-primary-container active:scale-95 self-end"
+            type="submit">
+            Join The Atelier
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="bg-[#f2eee3] dark:bg-stone-900 w-full mt-24">
+    <div
+      class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 py-20 w-full max-w-[1920px] mx-auto font-['Plus_Jakarta_Sans'] leading-relaxed">
+      <div class="flex flex-col gap-6">
+        <div class="text-xl font-bold tracking-tighter text-[#002858] dark:text-stone-100">LAND</div>
+        <p class="text-[#002858]/70 dark:text-stone-400 text-sm max-w-xs">
+          Architectural Precision. <br /> Interior Soul. <br /> Since 2012.
+        </p>
+      </div>
+      <div class="grid grid-cols-2 gap-8">
+        <div class="flex flex-col gap-4">
+          <h4 class="text-xs font-bold text-[#002858] uppercase tracking-widest mb-2">Explore</h4>
+          <a class="text-[#002858] dark:text-stone-100 font-semibold text-sm hover:text-[#745a36] transition-colors"
+            href="#">Journal</a>
+          <a class="text-[#002858]/70 dark:text-stone-400 text-sm hover:text-[#745a36] transition-colors"
+            href="#">Instagram</a>
+        </div>
+        <div class="flex flex-col gap-4">
+          <h4 class="text-xs font-bold text-[#002858] uppercase tracking-widest mb-2">Legal</h4>
+          <a class="text-[#002858]/70 dark:text-stone-400 text-sm hover:text-[#745a36] transition-colors"
+            href="#">Privacy</a>
+          <a class="text-[#002858]/70 dark:text-stone-400 text-sm hover:text-[#745a36] transition-colors"
+            href="#">Press</a>
+        </div>
+      </div>
+      <div class="flex flex-col md:items-end justify-between">
+        <div class="text-[#002858]/70 dark:text-stone-400 text-sm">
+          © 2024 LAND Interiors. <br /> Architectural Precision.
+        </div>
+        <div class="flex gap-4 mt-8 md:mt-0">
+          <span class="material-symbols-outlined text-[#002858]/60 cursor-pointer hover:text-[#002858]"
+            data-icon="language">language</span>
+          <span class="material-symbols-outlined text-[#002858]/60 cursor-pointer hover:text-[#002858]"
+            data-icon="share">share</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

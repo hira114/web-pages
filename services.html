@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-highest": "#e6e2d7",
+            "on-primary-fixed": "#001b3f",
+            "on-tertiary": "#ffffff",
+            "inverse-on-surface": "#f5f0e5",
+            "tertiary-fixed": "#e0e3e8",
+            "surface-container": "#f2eee3",
+            "outline-variant": "#c4c6d0",
+            "on-secondary-fixed-variant": "#5a4221",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary": "#ffffff",
+            "inverse-surface": "#323129",
+            "surface-tint": "#405e92",
+            "on-primary": "#ffffff",
+            "on-error": "#ffffff",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#ffddb5",
+            "primary-fixed-dim": "#abc7ff",
+            "tertiary": "#262a2e",
+            "primary-fixed": "#d7e3ff",
+            "on-tertiary-fixed": "#181c20",
+            "tertiary-fixed-dim": "#c3c7cc",
+            "primary": "#002858",
+            "surface-container-high": "#ece8dd",
+            "on-tertiary-fixed-variant": "#43474c",
+            "primary-container": "#1e3f71",
+            "error": "#ba1a1a",
+            "surface-bright": "#fdf9ee",
+            "secondary-fixed-dim": "#e4c196",
+            "on-primary-container": "#8eace4",
+            "on-surface": "#1c1c15",
+            "on-background": "#1c1c15",
+            "background": "#fdf9ee",
+            "inverse-primary": "#abc7ff",
+            "surface-dim": "#dedacf",
+            "outline": "#747780",
+            "surface-container-low": "#f7f3e8",
+            "on-primary-fixed-variant": "#274679",
+            "on-error-container": "#93000a",
+            "on-secondary-container": "#795e3a",
+            "secondary": "#745a36",
+            "tertiary-container": "#3c4044",
+            "on-surface-variant": "#43474f",
+            "surface": "#fdf9ee",
+            "secondary-container": "#ffdaad",
+            "on-tertiary-container": "#a8abb1",
+            "on-secondary-fixed": "#2a1800",
+            "surface-variant": "#e6e2d7"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "fontFamily": {
+            "headline": ["Plus Jakarta Sans"],
+            "body": ["Plus Jakarta Sans"],
+            "label": ["Plus Jakarta Sans"],
+            "editorial": ["Lora"]
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .bg-shift {
+      background-color: rgba(253, 249, 238, 0.8);
+    }
+  </style>
+</head>
+
+<body class="bg-surface font-body text-on-surface">
+  <!-- TopAppBar -->
+  <header class="fixed top-0 w-full z-50 glass-nav">
+    <div class="flex justify-between items-center w-full px-8 py-6 max-w-screen-2xl mx-auto">
+      <div class="text-2xl font-bold tracking-tighter text-[#002858] dark:text-slate-50 font-headline">
+        LAND Interiors
+      </div>
+      <nav class="hidden md:flex gap-12 items-center">
+        <a href="index.html"
+          class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">Portfolio</a>
+        <a href="services.html"
+          class="text-[#002858] dark:text-white border-b border-[#002858] pb-1 font-plus-jakarta tracking-tight">Services</a>
+        <a href="journal.html"
+          class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">Journal</a>
+        <a href="about.html"
+          class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">
+          About </a>
+        <a href="contact.html"
+          class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">Contact</a>
+
+      </nav>
+      <button
+        class="bg-primary text-on-primary px-6 py-2 text-xs font-bold tracking-widest uppercase transition-all active:opacity-70">
+        Inquire
+      </button>
+    </div>
+  </header>
+  <!-- Hero Section -->
+  <header class="relative w-full h-[921px] flex items-end overflow-hidden pt-32">
+    <div class="absolute inset-0 z-0">
+      <img alt="Architectural Foundation" class="w-full h-full object-cover grayscale brightness-90"
+        data-alt="Monolithic architectural staircase in a brutalist luxury villa with dramatic high-contrast sunlight and deep shadows on concrete walls"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_bfp-QNn4CMR6JymARcxYMqy2C6i6gU2tdfjIDaIEw4gYdz0jvKVCEm8ZmYbgm_MBIz7tqZPnchN1UdiYRwrsOhMdz9gB37mV_-tgoy1RqG_wugkPrz0KDGygAjtEATSCY5LlRo2b1PJDygAeT9oJcth9_488REKnanEP14t7LkpNRbRljZ6ZZ_EKBic_GZir92YO11IYmcjsE2DZ9WcSBFdoJDFLMKcb09HLoJ_Wvm-6OfOA3-5QYU050x-rHQu527xlK35I4G2c" />
+    </div>
+    <div class="relative z-10 w-full px-12 pb-24 max-w-[1920px] mx-auto">
+      <div class="bg-surface/70 backdrop-blur-xl p-12 max-w-3xl border-l-4 border-primary">
+        <h1 class="text-6xl md:text-8xl font-extrabold tracking-tighter text-primary leading-[0.9] mb-8">
+          Architectural Soul,<br />Refined Living
+        </h1>
+        <p class="font-editorial text-xl italic text-secondary leading-relaxed max-w-xl">
+          Translating raw structural intent into the intimate narrative of a home. We design spaces that honor the
+          geometry of light and the weight of materials.
+        </p>
+      </div>
+    </div>
+  </header>
+  <!-- Main Content Canvas -->
+  <main class="w-full">
+    <!-- Service Sections -->
+    <section class="py-32 px-12 max-w-[1920px] mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-24 gap-y-48">
+        <!-- 01 Architectural Design -->
+        <div class="group">
+          <span class="font-label tracking-[0.3em] text-[10px] uppercase text-outline mb-6 block">01. STRATEGIC
+            ARCHITECTURE</span>
+          <h2 class="text-4xl font-bold tracking-tight text-primary mb-8">Architectural Design</h2>
+          <p class="text-on-surface-variant leading-relaxed mb-10 max-w-lg">
+            We define the skeleton of luxury. Our architectural practice focuses on the dialogue between external
+            environments and internal sanctuary, ensuring every structure serves as a legacy.
+          </p>
+          <div class="flex flex-col gap-4 mb-12">
+            <div class="flex items-center gap-4 py-3 border-b border-outline-variant/20">
+              <span class="text-xs font-bold tracking-widest uppercase text-primary">01.1</span>
+              <span class="text-sm">Master Planning &amp; Feasibility</span>
+            </div>
+            <div class="flex items-center gap-4 py-3 border-b border-outline-variant/20">
+              <span class="text-xs font-bold tracking-widest uppercase text-primary">01.2</span>
+              <span class="text-sm">Spatial Programming</span>
+            </div>
+            <div class="flex items-center gap-4 py-3 border-b border-outline-variant/20">
+              <span class="text-xs font-bold tracking-widest uppercase text-primary">01.3</span>
+              <span class="text-sm">Environmental Integration</span>
+            </div>
+          </div>
+          <div class="relative aspect-video overflow-hidden">
+            <img alt="Technical Drawing"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              data-alt="Highly detailed technical architectural drawing overlayed on a dark grey stone surface with soft lighting"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbG4xsBfow3f1gws_JZb08LfETMk1xvRrI-I_-UrPlhhi7O3eQaqnKBOYFuLesE4ogDZwQ4i8udwb9MueXabXivncOQakkR1jyl52ESetoxtV40HQR7MZ5T27E0oHz48OGOC1iJoLLPH3VL--7nxUtvTmvZsdyvqRMFRcWgUVv5wdWu14r6P8uxcgYVRmRU93wAw25Rb0VNr4hQ5zLSU6mOeQzYBxtmLy9QGPuFtQ68QU4pYPtav_u3ub8xD8VdvsryrJP6t-lVrOA" />
+            <div
+              class="absolute bottom-4 right-4 bg-surface px-4 py-2 text-[10px] tracking-widest uppercase font-bold text-primary">
+              SPEC_FILE_74</div>
+          </div>
+        </div>
+        <!-- 02 Interior Styling -->
+        <div class="group md:mt-24">
+          <span class="font-label tracking-[0.3em] text-[10px] uppercase text-outline mb-6 block">02. SENSORY
+            CURATION</span>
+          <h2 class="text-4xl font-bold tracking-tight text-primary mb-8">Interior Styling</h2>
+          <p class="text-on-surface-variant leading-relaxed mb-10 max-w-lg">
+            The art of the atmosphere. We layer texture, light, and heritage pieces to create interiors that evoke
+            emotion and reflect the inhabitant’s personal history.
+          </p>
+          <div class="flex flex-col gap-4 mb-12">
+            <div class="flex items-center gap-4 py-3 border-b border-outline-variant/20">
+              <span class="text-xs font-bold tracking-widest uppercase text-primary">02.1</span>
+              <span class="text-sm">Material &amp; Texture Palettes</span>
+            </div>
+            <div class="flex items-center gap-4 py-3 border-b border-outline-variant/20">
+              <span class="text-xs font-bold tracking-widest uppercase text-primary">02.2</span>
+              <span class="text-sm">Artistic Articulation</span>
+            </div>
+            <div class="flex items-center gap-4 py-3 border-b border-outline-variant/20">
+              <span class="text-xs font-bold tracking-widest uppercase text-primary">02.3</span>
+              <span class="text-sm">Bespoke Soft Furnishings</span>
+            </div>
+          </div>
+          <div class="relative aspect-[4/5] overflow-hidden max-w-md mx-auto">
+            <img alt="Material Swatches"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              data-alt="Close-up of high-end textile samples in silk and linen next to a raw oak block on a parchment background"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMgRCAAiVtEDBjz5I9HrBrm5x4jJzGLm04d3Ivdvq0QXJrhwLE9_I09AG5RUav6TdV25UgolWO52J5tfjzpp0juClvA6yd12up7VDBf9PK64ohSQD4rpPSapYi8-1glASyTTbIAfwb2Rm_AN8kw9aIC5FLrNwGKD27nkJmvyvyglZAV7Y0zkBhPqeJWZnJmxCQELfO_jEkg2BnF-btcB6Xv6S03arY5NPPQ5PvYm3FO2TiHQUXzoWOlZzQCCzExHAV_Cex72gO-39R" />
+            <div class="absolute top-0 left-0 bg-primary text-white p-6 backdrop-blur-md">
+              <p class="text-[10px] tracking-widest uppercase font-bold">Curated Finish</p>
+            </div>
+          </div>
+        </div>
+        <!-- 03 Bespoke Furnishings -->
+        <div class="group">
+          <span class="font-label tracking-[0.3em] text-[10px] uppercase text-outline mb-6 block">03. ARTISAN
+            PRECISION</span>
+          <h2 class="text-4xl font-bold tracking-tight text-primary mb-8">Bespoke Furnishings</h2>
+          <p class="text-on-surface-variant leading-relaxed mb-10 max-w-lg">
+            Commissioning unique pieces that defy standard manufacturing. Our atelier works with global craftsmen to
+            produce furnishings that are sculptural in form and impeccable in function.
+          </p>
+          <div class="flex flex-col gap-4 mb-12">
+            <div class="flex items-center gap-4 py-3 border-b border-outline-variant/20">
+              <span class="text-xs font-bold tracking-widest uppercase text-primary">03.1</span>
+              <span class="text-sm">Custom Casegoods</span>
+            </div>
+            <div class="flex items-center gap-4 py-3 border-b border-outline-variant/20">
+              <span class="text-xs font-bold tracking-widest uppercase text-primary">03.2</span>
+              <span class="text-sm">Hardware &amp; Detail Design</span>
+            </div>
+            <div class="flex items-center gap-4 py-3 border-b border-outline-variant/20">
+              <span class="text-xs font-bold tracking-widest uppercase text-primary">03.3</span>
+              <span class="text-sm">Signature Lighting Systems</span>
+            </div>
+          </div>
+          <div class="bg-surface-container-low p-12">
+            <img alt="Bespoke Craft" class="w-full aspect-square object-cover mix-blend-multiply opacity-80"
+              data-alt="Elegant minimalist wooden chair with sharp geometric lines being carved by an artisan's hand in a workshop"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkjwZ8lDpwHSK28fi5vcHYSI15rgDif71ZUnb7kHJH9JziIRmlFJhQYMBYilPTo-G3LJjq_BwOB4hUgzcw554OQsyy98_mxPzP6oETMM2We9fcL5kw-AFrjVhlUQ1-jOVWcadMwdwE_TlScfZQCkNuSVK6tXxU5UhpcBatdYBfaqvZTRc1YTKEBeRLtR1G578qw-HZTvMTzmDIxC2sf3dAs12HKM_ySkCStg4Qg736GvexRGwgb5dJ_sc5QDOw7GH7hLaJGTRVJVAc" />
+          </div>
+        </div>
+        <!-- 04 Project Management -->
+        <div class="group md:mt-[-8rem]">
+          <span class="font-label tracking-[0.3em] text-[10px] uppercase text-outline mb-6 block">04. OPERATIONAL
+            EXCELLENCE</span>
+          <h2 class="text-4xl font-bold tracking-tight text-primary mb-8">Project Management</h2>
+          <p class="text-on-surface-variant leading-relaxed mb-10 max-w-lg">
+            Absolute control from conception to key handover. We navigate the complexities of procurement, site
+            supervision, and logistics to ensure the vision is never compromised.
+          </p>
+          <div class="flex flex-col gap-4 mb-12">
+            <div class="flex items-center gap-4 py-3 border-b border-outline-variant/20">
+              <span class="text-xs font-bold tracking-widest uppercase text-primary">04.1</span>
+              <span class="text-sm">Vendor Coordination</span>
+            </div>
+            <div class="flex items-center gap-4 py-3 border-b border-outline-variant/20">
+              <span class="text-xs font-bold tracking-widest uppercase text-primary">04.2</span>
+              <span class="text-sm">Quality Assurance Protocols</span>
+            </div>
+            <div class="flex items-center gap-4 py-3 border-b border-outline-variant/20">
+              <span class="text-xs font-bold tracking-widest uppercase text-primary">04.3</span>
+              <span class="text-sm">Logistics &amp; Installation</span>
+            </div>
+          </div>
+          <div class="relative overflow-hidden bg-primary p-1">
+            <div class="bg-surface-container-highest p-8 flex flex-col justify-center items-center h-80 text-center">
+              <span class="material-symbols-outlined text-4xl text-primary mb-4">architecture</span>
+              <h3 class="font-bold text-lg mb-2">Technical Execution</h3>
+              <p class="text-xs uppercase tracking-widest text-outline">Verified by Land Interiors</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- The Process -->
+    <section class="bg-surface-container py-32 px-12">
+      <div class="max-w-[1920px] mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-baseline mb-24 gap-8">
+          <h2 class="text-5xl font-bold tracking-tighter text-primary">The Process</h2>
+          <p class="font-editorial italic text-secondary text-lg max-w-md">Our methodical approach to transformation,
+            structured over four distinct phases.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-0">
+          <div
+            class="border-t border-outline-variant/30 pt-10 pb-20 px-4 group hover:bg-surface-container-low transition-colors duration-500">
+            <span
+              class="text-xs font-bold text-outline-variant group-hover:text-primary transition-colors mb-4 block">01</span>
+            <h4 class="text-xl font-bold mb-4">Discovery</h4>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Defining the project’s DNA through immersive site
+              visits and client dialogue.</p>
+          </div>
+          <div
+            class="border-t border-outline-variant/30 pt-10 pb-20 px-4 group hover:bg-surface-container-low transition-colors duration-500">
+            <span
+              class="text-xs font-bold text-outline-variant group-hover:text-primary transition-colors mb-4 block">02</span>
+            <h4 class="text-xl font-bold mb-4">Schematic Design</h4>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Developing the initial narrative through 3D
+              modeling and material boards.</p>
+          </div>
+          <div
+            class="border-t border-outline-variant/30 pt-10 pb-20 px-4 group hover:bg-surface-container-low transition-colors duration-500">
+            <span
+              class="text-xs font-bold text-outline-variant group-hover:text-primary transition-colors mb-4 block">03</span>
+            <h4 class="text-xl font-bold mb-4">Technical Execution</h4>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Precise engineering and detailed drafting for
+              flawless implementation.</p>
+          </div>
+          <div
+            class="border-t border-outline-variant/30 pt-10 pb-20 px-4 group hover:bg-surface-container-low transition-colors duration-500">
+            <span
+              class="text-xs font-bold text-outline-variant group-hover:text-primary transition-colors mb-4 block">04</span>
+            <h4 class="text-xl font-bold mb-4">Curation &amp; Reveal</h4>
+            <p class="text-sm text-on-surface-variant leading-relaxed">The final layer: art, furniture, and styling for
+              a turn-key experience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CTA Section -->
+    <section class="py-48 px-12 text-center bg-surface">
+      <div class="max-w-4xl mx-auto">
+        <span class="material-symbols-outlined text-primary text-6xl mb-12">drafts</span>
+        <h2 class="text-6xl font-bold tracking-tight text-primary mb-8">Begin Your Commission</h2>
+        <p class="font-editorial text-2xl text-on-surface-variant mb-16 italic">Let us translate your vision into a
+          physical legacy.</p>
+        <div class="flex flex-col md:flex-row items-center justify-center gap-8">
+          <button
+            class="bg-primary text-on-primary px-12 py-5 font-['Plus_Jakarta_Sans'] text-xs font-bold tracking-[0.2em] uppercase transition-all hover:bg-primary-container">
+            Request Consultation
+          </button>
+          <a class="font-['Plus_Jakarta_Sans'] text-[10px] font-bold tracking-[0.2em] uppercase text-secondary border-b border-secondary/30 pb-1 hover:border-secondary transition-all"
+            href="#">
+            Download Brochure
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="bg-[#f2eee3] dark:bg-stone-900 w-full pt-24 pb-12">
+    <div class="flex flex-col md:flex-row justify-between items-end px-12 w-full gap-8 max-w-[1920px] mx-auto">
+      <div class="flex flex-col gap-6">
+        <span class="text-lg font-bold tracking-widest text-[#002858] dark:text-stone-100">LAND INTERIORS</span>
+        <p
+          class="font-['Plus_Jakarta_Sans'] tracking-widest text-[10px] uppercase text-[#002858]/70 dark:text-stone-400">
+          © 2024 LAND INTERIORS. ARCHITECTURAL PRECISION.</p>
+      </div>
+      <div class="flex gap-8">
+        <a class="font-['Plus_Jakarta_Sans'] tracking-widest text-[10px] uppercase text-[#002858]/70 dark:text-stone-400 hover:text-[#002858] dark:hover:text-white underline underline-offset-4"
+          href="#">Journal</a>
+        <a class="font-['Plus_Jakarta_Sans'] tracking-widest text-[10px] uppercase text-[#002858]/70 dark:text-stone-400 hover:text-[#002858] dark:hover:text-white underline underline-offset-4"
+          href="#">Philosophy</a>
+        <a class="font-['Plus_Jakarta_Sans'] tracking-widest text-[10px] uppercase text-[#002858]/70 dark:text-stone-400 hover:text-[#002858] dark:hover:text-white underline underline-offset-4"
+          href="#">Atelier</a>
+        <a class="font-['Plus_Jakarta_Sans'] tracking-widest text-[10px] uppercase text-[#002858]/70 dark:text-stone-400 hover:text-[#002858] dark:hover:text-white underline underline-offset-4"
+          href="#">Terms</a>
+        <a class="font-['Plus_Jakarta_Sans'] tracking-widest text-[10px] uppercase text-[#002858]/70 dark:text-stone-400 hover:text-[#002858] dark:hover:text-white underline underline-offset-4"
+          href="#">Privacy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Lora:ital,wght@0,400;0,500;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#001b3f",
+                        "surface-dim": "#dedacf",
+                        "on-primary-fixed-variant": "#274679",
+                        "error": "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#e0e3e8",
+                        "surface-container-low": "#f7f3e8",
+                        "surface-bright": "#fdf9ee",
+                        "surface": "#fdf9ee",
+                        "primary": "#002858",
+                        "primary-container": "#1e3f71",
+                        "on-secondary-container": "#795e3a",
+                        "secondary-fixed-dim": "#e4c196",
+                        "tertiary": "#262a2e",
+                        "secondary-fixed": "#ffddb5",
+                        "secondary": "#745a36",
+                        "on-primary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1c1c15",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#5a4221",
+                        "on-secondary-fixed": "#2a1800",
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#ffdaad",
+                        "inverse-surface": "#323129",
+                        "surface-variant": "#e6e2d7",
+                        "on-surface-variant": "#43474f",
+                        "on-tertiary-container": "#a8abb1",
+                        "primary-fixed": "#d7e3ff",
+                        "surface-container": "#f2eee3",
+                        "surface-container-highest": "#e6e2d7",
+                        "primary-fixed-dim": "#abc7ff",
+                        "on-primary-container": "#8eace4",
+                        "inverse-on-surface": "#f5f0e5",
+                        "surface-container-high": "#ece8dd",
+                        "on-tertiary-fixed-variant": "#43474c",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#c3c7cc",
+                        "outline": "#747780",
+                        "background": "#fdf9ee",
+                        "on-tertiary-fixed": "#181c20",
+                        "tertiary-container": "#3c4044",
+                        "inverse-primary": "#abc7ff",
+                        "outline-variant": "#c4c6d0",
+                        "surface-tint": "#405e92",
+                        "on-background": "#1c1c15"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"],
+                        "editorial": ["Lora"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .whisper-shadow {
+            box-shadow: 0 10px 40px -5px rgba(28, 28, 21, 0.06);
+        }
+
+        .glass-nav {
+            background-color: rgba(253, 249, 238, 0.8);
+            backdrop-filter: blur(20px);
+        }
+
+        .silk-gradient {
+            background: linear-gradient(135deg, #002858 0%, #1e3f71 100%);
+        }
+
+        .ledger-input {
+            border: none;
+            border-bottom: 1px solid rgba(196, 198, 208, 0.4);
+            background: transparent;
+            border-radius: 0;
+            padding-left: 0;
+            padding-right: 0;
+        }
+
+        .ledger-input:focus {
+            outline: none;
+            box-shadow: none;
+            border-bottom-color: #002858;
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-body text-on-surface">
+    <!-- TopAppBar -->
+    <header class="fixed top-0 w-full z-50 glass-nav">
+        <div class="flex justify-between items-center w-full px-8 py-6 max-w-screen-2xl mx-auto">
+            <div class="text-2xl font-bold tracking-tighter text-[#002858] dark:text-slate-50 font-headline">
+                LAND Interiors
+            </div>
+            <nav class="hidden md:flex gap-12 items-center">
+                <a href="index.html"
+                    class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">Portfolio</a>
+                <a href="services.html"
+                    class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">
+                    Services </a>
+                <a href="journal.html"
+                    class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">Journal</a>
+                <a href="about.html"
+                    class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">About</a>
+                <a href="contact.html"
+                    class="text-[#002858] dark:text-white border-b border-[#002858] pb-1 font-plus-jakarta tracking-tight">Contact</a>
+
+
+            </nav>
+            <button
+                class="bg-primary text-on-primary px-6 py-2 text-xs font-bold tracking-widest uppercase transition-all active:opacity-70">
+                Inquire
+            </button>
+        </div>
+    </header>
+    <main class="pt-24">
+        <!-- Hero Section -->
+        <section class="px-8 py-24 md:py-40 max-w-screen-2xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-16 items-end">
+                <div class="md:col-span-8">
+                    <h1
+                        class="text-6xl md:text-8xl font-headline font-bold tracking-tighter text-primary leading-[0.9] mb-8">
+                        Connect with <br />the Atelier
+                    </h1>
+                    <p class="font-editorial text-2xl md:text-3xl text-secondary max-w-2xl leading-relaxed italic">
+                        Every masterpiece begins with a conversation. We invite you to share your vision and explore a
+                        partnership defined by architectural precision and curated soul.
+                    </p>
+                </div>
+                <div class="md:col-span-4 hidden md:block">
+                    <div class="aspect-[3/4] bg-surface-container-low relative overflow-hidden">
+                        <img alt="Interior of a luxury architectural studio"
+                            class="object-cover w-full h-full opacity-90"
+                            data-alt="Monochromatic interior of a high-end architectural studio with large drafting tables, natural light, and minimalist limestone walls"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ0I_4cIhmNiqAoLbbZpJCrv-tWyQdAsUJbjgGX-dH9zL2XIjjtIfEZLoBoTc_EbI9b_E3Y4CZVfoLVx0wGcJxHCceaAM4lUlyyUZAVICB3rekGFlxqrdAE3vQh7VWsnvWcrs2bPsnjprhuDpxKbGw98qR0qnA3aioV46fgI_6fVKcRRgBhy2uocf-tWQ5-WBE9ZdlLW3lGWNHKA61ln8Mv-D0AZzOvaZNqY1cPg3myToI57eEOUmgob0J7pTjcPEwmt6NtWwHtKYF" />
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Inquiry Form Section -->
+        <section class="bg-surface-container-low py-32 px-8">
+            <div class="max-w-screen-2xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-start">
+                    <div>
+                        <span class="text-xs font-bold tracking-widest uppercase text-secondary mb-4 block">Commission
+                            an Atelier Project</span>
+                        <h2 class="text-4xl font-headline font-bold text-primary mb-12">The Inquiry Process</h2>
+                        <div class="space-y-12">
+                            <div class="flex gap-6">
+                                <span class="font-headline text-3xl font-light text-outline-variant">01</span>
+                                <div>
+                                    <h3 class="font-bold text-primary mb-2">Initial Consultation</h3>
+                                    <p class="text-on-surface-variant leading-relaxed">A strategic dialogue to
+                                        understand your lifestyle, spatial requirements, and aesthetic inclinations.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-6">
+                                <span class="font-headline text-3xl font-light text-outline-variant">02</span>
+                                <div>
+                                    <h3 class="font-bold text-primary mb-2">Site Evaluation</h3>
+                                    <p class="text-on-surface-variant leading-relaxed">Our team conducts a physical
+                                        assessment of the context to ensure the design harmonizes with its environment.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="flex gap-6">
+                                <span class="font-headline text-3xl font-light text-outline-variant">03</span>
+                                <div>
+                                    <h3 class="font-bold text-primary mb-2">Bespoke Proposal</h3>
+                                    <p class="text-on-surface-variant leading-relaxed">A tailored architectural and
+                                        interior roadmap designed specifically for your project's unique footprint.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-surface-container-lowest p-12 whisper-shadow relative">
+                        <form action="#" class="space-y-10">
+                            <div class="relative">
+                                <label
+                                    class="text-[10px] font-bold tracking-widest uppercase text-secondary block mb-1">Full
+                                    Name</label>
+                                <input
+                                    class="w-full ledger-input font-headline text-sm uppercase tracking-wider text-primary placeholder:opacity-20"
+                                    placeholder="ALEXANDER VANCE" type="text" />
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                                <div class="relative">
+                                    <label
+                                        class="text-[10px] font-bold tracking-widest uppercase text-secondary block mb-1">Email
+                                        Address</label>
+                                    <input
+                                        class="w-full ledger-input font-headline text-sm uppercase tracking-wider text-primary placeholder:opacity-20"
+                                        placeholder="CLIENT@STUDIO.COM" type="email" />
+                                </div>
+                                <div class="relative">
+                                    <label
+                                        class="text-[10px] font-bold tracking-widest uppercase text-secondary block mb-1">Project
+                                        Type</label>
+                                    <select
+                                        class="w-full ledger-input font-headline text-sm uppercase tracking-wider text-primary appearance-none bg-transparent">
+                                        <option>Residential Estate</option>
+                                        <option>Commercial Atelier</option>
+                                        <option>Hospitality Concept</option>
+                                        <option>Yacht Interior</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="relative">
+                                <label
+                                    class="text-[10px] font-bold tracking-widest uppercase text-secondary block mb-1">Message
+                                    / Vision</label>
+                                <textarea
+                                    class="w-full ledger-input font-headline text-sm uppercase tracking-wider text-primary placeholder:opacity-20 resize-none"
+                                    placeholder="DESCRIBE YOUR SPACE..." rows="4"></textarea>
+                            </div>
+                            <button
+                                class="w-full silk-gradient text-on-primary py-5 font-bold tracking-[0.2em] uppercase text-sm transition-all active:scale-[0.98]"
+                                type="submit">
+                                Initiate Inquiry
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Global Offices Section -->
+        <section class="py-32 px-8 max-w-screen-2xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-baseline mb-20 gap-4">
+                <h2 class="text-5xl font-headline font-bold text-primary tracking-tight">Global Presence</h2>
+                <div class="h-[1px] flex-grow mx-8 bg-outline-variant opacity-20 hidden md:block"></div>
+                <p class="font-editorial italic text-secondary text-xl">Operating at the intersection of international
+                    craft.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <!-- London -->
+                <div class="group">
+                    <div class="aspect-video bg-surface-container mb-8 overflow-hidden relative">
+                        <img alt="London office architecture"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                            data-alt="Elegant Victorian facade in Mayfair London with clean architectural lines and soft overcast lighting"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZzMOLEZitvpD7V3q85cd99zY37sDcVfoPapqDEK_wedgcAplgqBo2j7lu4MniiwQqXkiqdowDc1mGyd6BQlPwd2lB_oyeYPyE4u3kxDC1ZyOtLs_Jh_OXBLxEMuaFThT4Bj8S7WWzneXK47vKUKE5GQBHGiB-g4lU4CqHs3y6tReFlsnei5R7fCs8k5VqBgAjPIC-28SC8kKDxx8_pKw7Qve9m40_UT-Mk7uoT_eUFBy9zuO-SLYNje561EcEV_4wHRp_cktX7dMK" />
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-4">London</h3>
+                    <p class="text-on-surface-variant leading-relaxed mb-6">
+                        24 Berkeley Square, Mayfair<br />
+                        London W1J 6HE, UK
+                    </p>
+                    <a class="text-secondary font-bold text-sm tracking-widest uppercase flex items-center gap-2 group/link"
+                        href="tel:+442079460123">
+                        +44 20 7946 0123
+                        <span
+                            class="material-symbols-outlined text-lg transition-transform group-hover/link:translate-x-1">arrow_forward</span>
+                    </a>
+                </div>
+                <!-- Milan -->
+                <div class="group">
+                    <div class="aspect-video bg-surface-container mb-8 overflow-hidden relative">
+                        <img alt="Milan office architecture"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                            data-alt="Modernist Italian courtyard in Milan featuring travertine marble surfaces and geometric shadows at midday"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB24lq08CDM7oo5G6GADttIao5U4FiutI-VpJY2cBt28oKr0ii8c3D2pNOc0XUHq0ZckM-gBgs7NWKnJbcSlW1KtsZuqMRQarwi73xUCbr1Qgf4JLLQzVaZfjHHZFu9SyfcN7WUS_iyXhtH2teNpKFq19oE0vX6_DmlclJ6DU6hMnNzb4gFMjR-bBvTdMTtqPFuwNcSTkf1mKieG6u1sGq-dJEEFuE2Fs6x7qOEcp4EjcIyigS2mxQ6pQXTulNDexJOKGADSxcstAAy" />
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-4">Milan</h3>
+                    <p class="text-on-surface-variant leading-relaxed mb-6">
+                        Via Monte Napoleone, 12<br />
+                        20121 Milano MI, Italy
+                    </p>
+                    <a class="text-secondary font-bold text-sm tracking-widest uppercase flex items-center gap-2 group/link"
+                        href="tel:+39021234567">
+                        +39 02 1234 567
+                        <span
+                            class="material-symbols-outlined text-lg transition-transform group-hover/link:translate-x-1">arrow_forward</span>
+                    </a>
+                </div>
+                <!-- New York -->
+                <div class="group">
+                    <div class="aspect-video bg-surface-container mb-8 overflow-hidden relative">
+                        <img alt="New York office architecture"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                            data-alt="Luxury high-rise window overlooking the Manhattan skyline at dusk with warm interior lights and cool blue sky"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDazbf5klu-kSJsRQXGkmQPtMR0kqS_4LEYUVKddZ6QaIBDgfSV1k67eqLZ9ToaK1q3HI2Bfkel_WPCMS2cywen52mltAA7gYWuCZNxKNcdtFo-2WNZsfJCuiyneLMeF7jURTgertLXOCBblIv2zn7XXC7bMFoJydwTSPqRFYR7OUWKbfKSvOLOMsWuOfq2T-pOAM5tkPT8UqdcWtGiEDsCNEI-YQIo3x5QgJBuLUZERn54BsT-A9U7lSIcmJoSMptdY68gcQ_ij1Tr" />
+                    </div>
+                    <h3 class="text-2xl font-headline font-bold text-primary mb-4">New York</h3>
+                    <p class="text-on-surface-variant leading-relaxed mb-6">
+                        150 Wooster St, SoHo<br />
+                        New York, NY 10012, USA
+                    </p>
+                    <a class="text-secondary font-bold text-sm tracking-widest uppercase flex items-center gap-2 group/link"
+                        href="tel:+12125550198">
+                        +1 212 555 0198
+                        <span
+                            class="material-symbols-outlined text-lg transition-transform group-hover/link:translate-x-1">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- Final Statement CTA -->
+        <section class="py-40 px-8 relative overflow-hidden">
+            <div class="absolute inset-0 bg-primary z-0 opacity-5"></div>
+            <div class="max-w-4xl mx-auto text-center relative z-10">
+                <p class="font-editorial text-4xl md:text-5xl text-primary leading-tight mb-12">
+                    "Design is the silent ambassador of your story. Let us help you tell it with unwavering precision."
+                </p>
+                <div class="flex justify-center gap-8">
+                    <div class="text-center">
+                        <span class="block text-xs font-bold tracking-widest uppercase text-secondary mb-1">General
+                            Inquiries</span>
+                        <a class="text-primary font-headline font-semibold text-lg hover:underline underline-offset-8 decoration-primary/30"
+                            href="mailto:atelier@landinteriors.com">atelier@landinteriors.com</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="w-full py-16 px-8 mt-auto bg-[#f2eee3] dark:bg-slate-900 border-t border-outline-variant/10">
+        <div class="max-w-screen-2xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12 w-full">
+                <div class="space-y-6">
+                    <div class="text-lg font-bold text-[#002858] dark:text-white font-headline">LAND Interiors</div>
+                    <p
+                        class="text-[#002858]/70 dark:text-slate-300 font-plus-jakarta text-xs uppercase tracking-widest leading-relaxed max-w-sm">
+                        © 2024 LAND Interiors. Crafted for Architectural Precision.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-12">
+                    <div class="flex flex-col gap-4">
+                        <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-primary/40">Studio</span>
+                        <a class="text-sm uppercase tracking-widest text-[#002858]/70 hover:text-[#002858] underline decoration-1 underline-offset-4 transition-all"
+                            href="#">Journal</a>
+                        <a class="text-sm uppercase tracking-widest text-[#002858]/70 hover:text-[#002858] underline decoration-1 underline-offset-4 transition-all"
+                            href="#">Press</a>
+                    </div>
+                    <div class="flex flex-col gap-4">
+                        <span
+                            class="text-[10px] font-bold tracking-[0.2em] uppercase text-primary/40">Information</span>
+                        <a class="text-sm uppercase tracking-widest text-[#002858]/70 hover:text-[#002858] underline decoration-1 underline-offset-4 transition-all"
+                            href="#">Legal</a>
+                        <a class="text-sm uppercase tracking-widest text-[#002858]/70 hover:text-[#002858] underline decoration-1 underline-offset-4 transition-all"
+                            href="#">Privacy</a>
+                    </div>
+                    <div class="flex flex-col gap-4">
+                        <span class="text-[10px] font-bold tracking-[0.2em] uppercase text-primary/40">Social</span>
+                        <a class="text-sm uppercase tracking-widest text-[#002858]/70 hover:text-[#002858] underline decoration-1 underline-offset-4 transition-all"
+                            href="#">Instagram</a>
+                        <a class="text-sm uppercase tracking-widest text-[#002858]/70 hover:text-[#002858] underline decoration-1 underline-offset-4 transition-all"
+                            href="#">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

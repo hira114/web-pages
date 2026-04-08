@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Lora:ital,wght@0,400;0,700;1,400&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#e4c196",
+                        "inverse-primary": "#abc7ff",
+                        "surface-dim": "#dedacf",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#f5f0e5",
+                        "primary-container": "#1e3f71",
+                        "secondary": "#745a36",
+                        "primary": "#002858",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e6e2d7",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#ece8dd",
+                        "surface-variant": "#e6e2d7",
+                        "on-primary-fixed": "#001b3f",
+                        "background": "#fdf9ee",
+                        "tertiary-fixed": "#e0e3e8",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#8eace4",
+                        "surface": "#fdf9ee",
+                        "surface-container": "#f2eee3",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#a8abb1",
+                        "on-surface-variant": "#43474f",
+                        "on-surface": "#1c1c15",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#181c20",
+                        "surface-tint": "#405e92",
+                        "on-background": "#1c1c15",
+                        "on-primary-fixed-variant": "#274679",
+                        "on-tertiary-fixed-variant": "#43474c",
+                        "tertiary": "#262a2e",
+                        "outline-variant": "#c4c6d0",
+                        "inverse-surface": "#323129",
+                        "on-secondary-fixed": "#2a1800",
+                        "on-secondary-container": "#795e3a",
+                        "secondary-container": "#ffdaad",
+                        "tertiary-fixed-dim": "#c3c7cc",
+                        "outline": "#747780",
+                        "secondary-fixed": "#ffddb5",
+                        "primary-fixed": "#d7e3ff",
+                        "tertiary-container": "#3c4044",
+                        "surface-container-low": "#f7f3e8",
+                        "primary-fixed-dim": "#abc7ff",
+                        "on-secondary-fixed-variant": "#5a4221",
+                        "surface-bright": "#fdf9ee",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"],
+                        "editorial": ["Lora"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .editorial-text {
+            font-family: 'Lora', serif;
+        }
+
+        .glass-nav {
+            background-color: rgba(253, 249, 238, 0.8);
+            backdrop-filter: blur(20px);
+        }
+
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0, 40, 88, 0.05), transparent);
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-body text-on-surface">
+    <!-- TopAppBar -->
+    <header class="fixed top-0 w-full z-50 glass-nav">
+        <div class="flex justify-between items-center w-full px-8 py-6 max-w-screen-2xl mx-auto">
+            <div class="text-2xl font-bold tracking-tighter text-[#002858] dark:text-slate-50 font-headline">
+                LAND Interiors
+            </div>
+            <nav class="hidden md:flex gap-12 items-center">
+                <a href="index.html"
+                    class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">Portfolio</a>
+                <a href="services.html"
+                    class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">
+                    Services </a>
+                <a href="journal.html"
+                    class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">Journal</a>
+                <a href="about.html"
+                    class="text-[#002858] dark:text-white border-b border-[#002858] pb-1 font-plus-jakarta tracking-tight">About</a>
+                <a href="contact.html"
+                    class="text-[#002858]/60 dark:text-slate-400 font-plus-jakarta tracking-tight transition-colors duration-300 hover:text-[#002858]">Contact</a>
+            </nav>
+            <button
+                class="bg-primary text-on-primary px-6 py-2 text-xs font-bold tracking-widest uppercase transition-all active:opacity-70">
+                Inquire
+            </button>
+        </div>
+    </header>
+    <main class="pt-32">
+        <!-- Hero Section -->
+        <section class="px-6 md:px-12 py-24 max-w-screen-2xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-end">
+                <div class="md:col-span-8">
+                    <h1 class="text-5xl md:text-8xl font-bold tracking-tighter text-primary leading-tight">
+                        Architectural Soul, <br />
+                        <span class="editorial-text italic font-normal">Refined Living.</span>
+                    </h1>
+                </div>
+                <div class="md:col-span-4 pb-4">
+                    <p class="text-secondary editorial-text text-xl leading-relaxed">
+                        Since 1994, LAND Interiors has redefined the boundaries between structural precision and the
+                        emotional resonance of home.
+                    </p>
+                </div>
+            </div>
+            <div class="mt-24 w-full h-[716px] relative overflow-hidden">
+                <img class="w-full h-full object-cover"
+                    data-alt="wide shot of a minimalist luxury living room with high ceilings, floor to ceiling windows, and custom walnut cabinetry in soft morning light"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDZC7NNRLXwx2qKXDCZTIHmid9y-2AMn8oqZNTPfUTUhJCFcLZfy6fUnwT5oQH6Y7jxv4JYWhHMHEFxH_A66E5aPeMy6LgkVf4ciXNnyYEtSooLS4JzNcGns88c020f4TU6Zawi89Mk1Dnqr8fYPUY5ypPgViiw7zrE6CvMaLphwUStnlS6fUF2fvSyNeDc6349QDimx8P_a4VVB10n9FYI8rHD4RcGjvJAE_0LlwRP8lY0PpEi3hY0R9pVgbW1pIBy_JFZ17y3XLA" />
+                <div class="absolute bottom-12 left-12 bg-surface/80 backdrop-blur-md p-8 max-w-md">
+                    <p class="text-xs tracking-[0.2em] uppercase font-bold text-primary mb-4">The Legacy</p>
+                    <p class="text-sm leading-relaxed text-on-surface">
+                        Our journey began with a single vision: to treat every interior as a living sculpture.
+                        Today, we are a global collective of architects and artisans dedicated to the pursuit of
+                        timelessness.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- Our Methodology -->
+        <section class="bg-surface-container-low py-32">
+            <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+                    <div>
+                        <span
+                            class="text-xs tracking-[0.3em] uppercase font-bold text-secondary mb-8 block">Process</span>
+                        <h2 class="text-4xl md:text-6xl font-bold text-primary mb-12 tracking-tight">The Atelier
+                            Method</h2>
+                        <div class="space-y-12">
+                            <div class="group">
+                                <div class="flex items-start gap-6">
+                                    <span class="text-primary-container font-bold text-xl">01</span>
+                                    <div>
+                                        <h3 class="text-xl font-bold mb-3 uppercase tracking-wide">Technical Rigor
+                                        </h3>
+                                        <p class="text-on-surface/70 leading-relaxed">Every line is calculated for
+                                            spatial harmony. We employ advanced architectural modeling to ensure
+                                            structural integrity matches aesthetic ambition.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="group">
+                                <div class="flex items-start gap-6">
+                                    <span class="text-primary-container font-bold text-xl">02</span>
+                                    <div>
+                                        <h3 class="text-xl font-bold mb-3 uppercase tracking-wide">Artistic
+                                            Intuition</h3>
+                                        <p class="text-on-surface/70 leading-relaxed">Precision only takes a project
+                                            so far. Our designers infuse each space with soul, curating light and
+                                            texture to evoke specific emotional responses.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <img class="w-full h-[600px] object-cover grayscale brightness-90"
+                            data-alt="monochrome architectural detail showing sharp shadows and clean concrete lines with an artistic composition"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB48m5tTWWePVvCbowJBYCyN1n3wcg47dx5P28x9_1a14xXT50dXNlyvP1dEPpdd4yejsHZxrVCYkaM4wUk2mchMBqnA-Pg6Wr0IzpUZ0gtSLBnxNfUxVyp7xUHWixi61J610ncp8JzFnP6woZm9ti3XOlqpnTX99rSgVpGCMrU6tFWxyKnYAy_hpe7MSLhrgcl2QcFQTZcGFH9SyeTaAyLFN2sm3TfqaPtsncqEjy2vnOfpgsDUyWsAxSqlVbOFgizeToHgNPMnsW5" />
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Material Integrity -->
+        <section class="py-32 overflow-hidden">
+            <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-8">
+                    <h2 class="text-4xl md:text-6xl font-bold text-primary max-w-xl leading-tight">A Curation of
+                        Material Integrity.</h2>
+                    <p class="text-secondary max-w-xs uppercase tracking-widest text-xs font-bold pb-2">Ethically
+                        Sourced. Exceptionally Crafted.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Material 1 -->
+                    <div class="flex flex-col gap-6">
+                        <div class="h-[400px] overflow-hidden">
+                            <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                                data-alt="macro photograph of white Italian Calacatta marble with deep grey veins and a polished finish"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBj3Qd0IITz48MMZlkYiepUzpf6NvPrqp97SNvVptM_sdHVqiCicXiKSveZ3F8JTlVZ536DnvGCtTvQRblr5DdIr5Fem2Tpxvx_ptVFDdXuQ8Ghn_SjC6ug_RL8-97l8hLJlD1JLj_DtiBoCsr4pouPeCIsgHIANM4PL8hTxB8xyt-N5flauZXZtVVTQvSsZA2fnSSxTViZK_8mx_JQKEXlZfKcKCOStJMxbDo5WhS18Rqg1sHXXL95BMRcChgq7hTZ45-4alfSFnDG" />
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg uppercase tracking-wider mb-2">Italian Marble</h4>
+                            <p class="text-sm text-on-surface/60 italic editorial-text">Sourced from the historic
+                                quarries of Carrara, hand-selected for vein consistency.</p>
+                        </div>
+                    </div>
+                    <!-- Material 2 -->
+                    <div class="flex flex-col gap-6 md:mt-24">
+                        <div class="h-[400px] overflow-hidden">
+                            <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                                data-alt="close up of distressed dark reclaimed oak wood planks with natural knots and rich grain texture"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBekeqX6hmbMvV7Cy7Fw3CBgpUwn6p6aGPQcTm3NtkkRZ5U9tVewQuKieHtdENdIa0go_Q8uQUeDN-mbA7yGeY3BjWBoVhO1Ka96mQfH7xP4HP4k3d1pSpY3byF_5zDUFlUvnMgreYt0xaKwQyoUPp7uiV_Z9HhxqobWaWzYhBakXK8R8Mn2YvZws12LOQ51aZOMAuKGaLRxRLuE5S3u43SJNZqszlvl3NlfI5HcKn0q5azNi_8RIdhkyYCI2EmolL9zPVUH2-NyVAO" />
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg uppercase tracking-wider mb-2">Reclaimed Oak</h4>
+                            <p class="text-sm text-on-surface/60 italic editorial-text">Century-old timber salvaged
+                                and treated to preserve its architectural history.</p>
+                        </div>
+                    </div>
+                    <!-- Material 3 -->
+                    <div class="flex flex-col gap-6">
+                        <div class="h-[400px] overflow-hidden">
+                            <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                                data-alt="soft textured heavy weight Belgian linen fabric draped elegantly with gentle shadows"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBS0NXtlJA591RgTWc1N41CjGDn8iJGooCdIWw54iHr6r2HN5tKCBssC5D3i9M0z-qQC_NOMNWvEqAiVFykrvrFXLHmjU8Vk_Pe-4iPJhV7LiK2CL7QwZmVNvsUYRoD3IW_21K_BwRuYYKrw6gm2P5fRhWJIFB4Q13lgqdpR18VXjXQHiO6xoxcBBglyIPgSRDu1plEXSlFuzXM24-kURi-vF8ckjfCbWcTt1weYbiTf1Y5SSjpviMrpB9m0rO4_JdlKRekeoFUZQjm" />
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg uppercase tracking-wider mb-2">Belgian Linens</h4>
+                            <p class="text-sm text-on-surface/60 italic editorial-text">Natural, heavy-gauge
+                                textiles providing tactile warmth to sterile spaces.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- The Collective -->
+        <section class="bg-surface-container py-32">
+            <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+                <h2 class="text-xs tracking-[0.4em] uppercase font-bold text-secondary mb-24 text-center">Leadership
+                    Collective</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-primary/10">
+                    <!-- Julian -->
+                    <div class="bg-surface p-12 flex flex-col md:flex-row gap-12 items-center">
+                        <div class="w-48 h-64 overflow-hidden flex-shrink-0">
+                            <img class="w-full h-full object-cover grayscale"
+                                data-alt="professional portrait of Julian V. Sterling, a mature man in a tailored dark suit with a modern architectural background"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgUI4kREpZEo5U71ndKL9_zZS8nlZveR0ciZ4D3MYaxXDcQ9OHuEvdBdgn5Q-0xQoBBWJvlmYB83WBkt9E8Qi47gjSSnzlrOhibRTs-p4X0JxAa18K1PoYf84NPcdkY5q1T2LUqdLLV3sGzu6OXzHZV3d-xmbaEqNKOtTIwh8e2cqDO6vSLquJfg8Z9qMZRbmq80uDOrncOvvqU9XXPf0qam8CtdRf2Nblik5yelV4qOAIOlLAwjowFp-dDhWHONEY_O1c-3kurEpF" />
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-primary mb-2">Julian V. Sterling</h3>
+                            <p class="text-secondary font-bold text-xs uppercase tracking-widest mb-6">Managing
+                                Partner</p>
+                            <p class="text-sm leading-relaxed text-on-surface/70">A visionary in architectural
+                                finance and heritage restoration, Julian guides the firm's global expansion and
+                                strategic partnerships.</p>
+                        </div>
+                    </div>
+                    <!-- Elena -->
+                    <div class="bg-surface p-12 flex flex-col md:flex-row gap-12 items-center">
+                        <div class="w-48 h-64 overflow-hidden flex-shrink-0">
+                            <img class="w-full h-full object-cover grayscale"
+                                data-alt="professional portrait of Elena Rossi-Giles, a sophisticated woman with sharp features in minimalist professional attire"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRZ2aua3ptq9mkn91lI8-hk6z6jiC9EEiAlHQOeHtUwK-MbaJ87pwMkqoivvg7c6A6neR4TEN1JdBQVHTraesDsQx9n4SW0jCUz0oA8oRl2ZjlGEAxt-L3WAEdzoc0MSRxSg5t4b3kTw50ozEAUu3o11d2ttZcVG4g4IU3P1D8luRc1AaTjd6OfAKoUaZ9oweG6Lgj-VTGw4pq7_OCDlcaxZB7g1-X54RYYJ6aUtR_UeBtcCs8K8DEtIcsmudm5eMvE5Yvku1KqHBh" />
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-primary mb-2">Elena Rossi-Giles</h3>
+                            <p class="text-secondary font-bold text-xs uppercase tracking-widest mb-6">Creative
+                                Director</p>
+                            <p class="text-sm leading-relaxed text-on-surface/70">With roots in Milanese design,
+                                Elena oversees the artistic narrative of every commission, ensuring a cohesive
+                                atelier signature.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Global Horizon -->
+        <section class="py-32">
+            <div class="max-w-screen-2xl mx-auto px-6 md:px-12 text-center">
+                <h2 class="text-4xl md:text-6xl font-bold text-primary mb-16 tracking-tight">Global Horizon</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <div class="p-12 bg-surface-container-low">
+                        <h4 class="text-xl font-bold mb-4 uppercase tracking-widest text-primary">London</h4>
+                        <p class="text-on-surface/60 text-sm">Marylebone Atelier<br />14 Wimpole Mews<br />+44 20
+                            7946 0120</p>
+                    </div>
+                    <div class="p-12 bg-surface-container-high scale-105 shadow-xl shadow-on-surface/5">
+                        <h4 class="text-xl font-bold mb-4 uppercase tracking-widest text-primary">Milan</h4>
+                        <p class="text-on-surface/60 text-sm">Via Montenapoleone, 27<br />20121 Milano MI<br />+39
+                            02 345 6789</p>
+                    </div>
+                    <div class="p-12 bg-surface-container-low">
+                        <h4 class="text-xl font-bold mb-4 uppercase tracking-widest text-primary">New York</h4>
+                        <p class="text-on-surface/60 text-sm">5th Avenue Studios<br />Flatiron District<br />+1 212
+                            555 0198</p>
+                    </div>
+                </div>
+                <div class="mt-24 h-[500px] w-full">
+                    <img class="w-full h-full object-cover"
+                        data-alt="abstract world map with golden dots on a deep navy background, elegant and minimalist design"
+                        data-location="Global"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYcRYlC9OpZzBt1uV2TA1BUAzYQTO0q_frwXt1MyKb12mshej9XDAdZuo5Zuu4kO0YbDFzPg60QVt8x11b6yiuvT3A9S_r-BCTrlvV3WoJOp9uiHcAQNGwoqtBS9BxlZe5vJhZoRpTrsCGHaxZGLjyzgaqVppJjVuSbV7L533Ma9B7vT1l9gXPcw-86YXRnPFsVnu67DRgTaRQ3Jq7BaJbPoTPmEH2kIhtwxNc-OVOOc0bX4d0Y9XwO_98AqHN-QJNji8dRWJC6ATH" />
+                </div>
+            </div>
+        </section>
+        <!-- Call to Action -->
+        <section class="mb-24 px-6 md:px-12">
+            <div class="max-w-screen-2xl mx-auto bg-primary text-on-primary p-24 text-center relative overflow-hidden">
+                <!-- Background decoration -->
+                <div class="absolute inset-0 opacity-10 pointer-events-none">
+                    <div
+                        class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary-container to-transparent">
+                    </div>
+                </div>
+                <h2 class="text-5xl md:text-7xl font-bold mb-8 tracking-tighter">Begin Your Commission</h2>
+                <p class="editorial-text italic text-xl mb-12 text-on-primary/80 max-w-2xl mx-auto">
+                    We accept a limited number of residential and commercial commissions each year to ensure
+                    uncompromising precision.
+                </p>
+                <button
+                    class="bg-surface text-primary px-12 py-5 text-sm font-bold uppercase tracking-[0.2em] hover:bg-surface-container-lowest transition-colors active:scale-[0.99]">
+                    Inquiry for Consultation
+                </button>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="w-full mt-24 bg-[#f2eee3]">
+        <div
+            class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full border-t border-[#002858]/10 max-w-screen-2xl mx-auto">
+            <div class="mb-8 md:mb-0">
+                <span class="text-lg font-bold text-[#002858]">LAND INTERIORS</span>
+                <p class="mt-4 font-['Plus_Jakarta_Sans'] text-xs tracking-[0.2em] uppercase text-[#745a36]">© 2024
+                    LAND INTERIORS. ARCHITECTURAL PRECISION.</p>
+            </div>
+            <div class="flex gap-12">
+                <a class="font-['Plus_Jakarta_Sans'] text-xs tracking-[0.2em] uppercase text-[#745a36] hover:text-[#002858] transition-colors"
+                    href="#">Privacy Policy</a>
+                <a class="font-['Plus_Jakarta_Sans'] text-xs tracking-[0.2em] uppercase text-[#745a36] hover:text-[#002858] transition-colors"
+                    href="#">Terms of Service</a>
+                <a class="font-['Plus_Jakarta_Sans'] text-xs tracking-[0.2em] uppercase text-[#745a36] hover:text-[#002858] transition-colors"
+                    href="#">Instagram</a>
+                <a class="font-['Plus_Jakarta_Sans'] text-xs tracking-[0.2em] uppercase text-[#745a36] hover:text-[#002858] transition-colors"
+                    href="#">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
